@@ -1,4 +1,4 @@
-GENERAL DATA
+### GENERAL DATA
 
 RDI -	Argument 1
 RSI -	Argument 2
@@ -8,15 +8,17 @@ R8  -	Argument 5
 R9  -	Argument 6
 
 
-STACK
+### STACK
 
 RBP -	Stack frame/base pointer
 RSP -	Stack pointer
 
 
-LINUX SYSCALL
+### LINUX SYSCALL
 
 rax - arg1
 rdi - arg2
+
+### Return from function block
 
 To return from block, set eax with 0 & ret
