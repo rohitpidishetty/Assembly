@@ -18,3 +18,5 @@ LINUX SYSCALL
 
 rax - arg1
 rdi - arg2
+
+To return from block, set eax with 0 & ret
